@@ -1,15 +1,4 @@
 """
-core.py
-══════════════════════════════════════════════════════════════════════════════
-MisinfoRadar v3 — SHARED CORE MODULE
-All logic lives here. Every other file imports ONLY from this file.
-
-New in v3:
-  ✦ URL scraping   — paste any news/article URL
-  ✦ File upload    — .txt  .csv  .json  supported
-  ✦ RSS/live feeds — BBC, Reuters, AP, Guardian (real-time)
-  ✦ Social text    — direct paste with hashtag / mention cleaning
-══════════════════════════════════════════════════════════════════════════════
 """
 
 import re, math, random, logging, unicodedata, json, csv, io, os, sys
